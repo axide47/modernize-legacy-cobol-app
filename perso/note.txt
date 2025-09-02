@@ -1,0 +1,13 @@
+cobc -x main.cob operations.cob data.cob -o accountsystem
+
+
+./accountsystem
+
+
+account system : version py
+
+run cli test : génére cobol
+run python runner : génère python
+
+compare cli to python : compare les deux résultats
+
